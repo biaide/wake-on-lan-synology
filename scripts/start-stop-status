@@ -1,0 +1,3 @@
+#!/bin/sh
+# This package has no service. Never send WOL during DSM boot or package lifecycle events.
+exit 0

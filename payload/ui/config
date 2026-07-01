@@ -1,0 +1,11 @@
+{
+  ".url": {
+    "com.biaide.wolbutton": {
+      "type": "url",
+      "icon": "images/wol_{0}.png",
+      "title": "Wake PC",
+      "url": "/webman/3rdparty/wolbutton/wake.html",
+      "allUsers": true
+    }
+  }
+}
